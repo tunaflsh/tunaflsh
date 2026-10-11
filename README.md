@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-- Currently a CS Student
+- A fellow student
 - Languages: English, German, Russian, Vietnamese
 - Pronouns: He/Him
 - Discord: tunaflsh
