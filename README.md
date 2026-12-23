@@ -1,8 +1,7 @@
-### Hi there 👋
+### About Me
 
-- A fellow student
+- Occupation: always student
 - Languages: English, German, Russian, Vietnamese
-- Pronouns: He/Him
 - Discord: tunaflsh
 
 <!--
